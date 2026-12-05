@@ -76,17 +76,39 @@ A record satisfying all conditions is assigned `FRAUD_FLAG = 1`; otherwise it is
 
 The research package is expected to contain the following files:
 
-```text
 project/
+│
 ├── README.md
-├── updated.ipynb
+│
 ├── prescription_interpretation/
-│   └── [qwel_vlm_promp.ipynb]
+│   └── qwel_vlm_promp.ipynb
+│
+├── fraud_claim_detection/
+│   └── Updated.ipynb
+│
 ├── data/
-│   └── [authorized dataset location; confidential data should not be committed]
-└── results/
-    └── [generated tables, plots and explanation outputs]
-```
+│   ├── prescription_dataset/
+│   │   └── Handwritten Medical Prescriptions Collection/
+│   │       └── [Kaggle dataset files]
+│   │
+│   └── fraud_claim_dataset/
+│       └── TA_Claims.xlsx
+│
+├── results/
+│   ├── prescription_interpretation/
+│   │   ├── extracted_prescriptions/
+│   │   └── evaluation_results/
+│   │
+│   └── fraud_claim_detection/
+│       ├── performance_metrics/
+│       ├── confusion_matrices/
+│       ├── shap_plots/
+│       ├── lime_explanations/
+│       └── cross_validation_results/
+│
+├── requirements.txt
+│
+└── .gitignore
 
 The claims notebook and prescription source code are separate experimental workflows. If the final submission uses different filenames, update this tree to reflect the exact repository contents.
 
